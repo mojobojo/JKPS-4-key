@@ -59,6 +59,7 @@ Click with **right mouse button** on the button to edit it
 - If the program lags only in OBS then close its menu.
 - In the menu, under **Other**, you can toggle **Show Key Lock** and **Show Order Errors** to highlight simultaneous key-lock issues and out-of-order presses.
 - For Linux users: [**SFML 2.5.1**](https://www.sfml-dev.org/) must be installed.
+- On Wayland: the program can only detect inputs while out-of-focus if the user is added to the input group: `sudo gpasswd -a $USER input`, then log out and back in again.
 
 # [Themes](Wiki/Themes.md)
 
